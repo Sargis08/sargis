@@ -1,0 +1,144 @@
+// const a = 45
+// const b = 90
+// const c = 180 - (a + b)
+// console.log (c)
+
+
+
+
+// const average = 1200
+// const firstEmploee = 1500
+// const secondEmployee = 700
+// const thirdEmployee = average * 3 - (firstEmploee + secondEmployee)
+// console.log (thirdEmployee)
+
+
+
+
+
+// const number =306
+// const hundreds = Math.floor(number / 100);
+// const tens = Math.floor((number % 100) / 10);
+// const units = number % 10;
+// console.log (hundreds + tens + units);
+
+
+// let a = +prompt("a");
+// let b = +prompt("b");
+// let c = !(a % b === 0 || b % a === 0);
+// console.log(+c);
+
+
+// let a = ("2")
+// let b = ("3")
+// let c = ("5")
+// let res =  (a + b > c && a + c > b && c + b > a)
+// console.log (res)
+
+
+// let n = ("3");
+// let result = "" + n + (n * 2) + (n * 3);
+// console.log(result);
+
+
+// let n = "25"
+// let round = Math.round(n / 50) * 50
+// console.log(round)
+
+
+// let name = "john"
+// let admin = name
+// console.log (admin)
+
+
+// let i = 10;
+// let n = i++ % 5;
+// console.log(i,n)
+
+// let a = 14
+// let b = 5
+// console.log(a + b)
+// console.log(a - b)
+// console.log(a * b)
+// console.log(a / b)
+// console.log(a % b)
+
+
+// let name = "sargis"
+// let age = 17
+// console.log(`My name is ${name},I am ${age}`)
+
+// let a = 8
+// let b = 12
+// a = a + b
+// b = a - b
+// a = a - b
+// console.log(a,b)
+
+
+// let n = 9956
+// let x = n % 100
+// console.log (x)
+
+// let a = 8
+// console.log(a > 0)
+
+
+
+// let c = 40
+// let f = (40 * 1,8) + 32
+// console.log(f)
+
+
+
+// const a = 5
+// console.log("work")
+// if(a > 3) {console.log ("working")}
+
+
+// let n = 0
+
+// if (n < 0) {
+//   console.log("yes");
+// } else {
+//   console.log("no");
+// }
+
+
+
+// let number = 6
+// let result = number > 0 ? "yes" : "no"
+// console.log(result)
+
+
+// const a = -12
+// const b = 9
+// const c = 13
+// if(c > a && c < b) {console.log("in bounds")}
+// else{console.log("out of bounds")}
+
+// let n = 12
+
+// if (n >= 10 && n <= 99) {
+//   let firstDigit = Math.floor(n / 10);
+//   let secondDigit = n % 10;
+  
+//   if (firstDigit > secondDigit) {
+//     console.log("yes");
+//   } else {
+//     console.log("no");
+//   }
+// } else {
+//   console.log("no");
+// }
+
+
+// const username = "sargis"
+// if(username.length > 4 ){console.log("your name is valid")}
+// else{console.log("your name is not valid")}
+
+// const code = 5
+// if((code >= "A" && code <= "Z")) {console.log("Character is an ALPHABET")}
+// else{console.log("Character is not ALPHABET")}
+
+

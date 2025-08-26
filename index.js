@@ -1006,3 +1006,103 @@
 // console.log(countVowels('Hello word'))
 
 
+// const payments = [
+// {
+// studentId: 1, 
+// studentName: "John Doe", 
+// payedAmount: 1600, 
+// year: 2020, 
+// },
+// {
+// studentId: 1, 
+// studentName: "John Doe",
+// payedAmount: 1500,
+// year: 2021
+// },
+// {
+// studentId: 1, 
+// studentName: "John Doe",
+// payedAmount: 1400,
+// year: 2022
+// },
+// {
+// studentId: 1, 
+// studentName: "John Doe",
+// payedAmount: 1300,
+// year: 2023
+// },
+// {
+// studentId: 2, 
+// studentName: "Lu Kang",
+// payedAmount: 1500,
+
+// year: 2020
+// },
+// {
+// studentId: 2, 
+// studentName: "Lu Kang",
+// payedAmount: 1400,
+// year: 2021
+// },
+// {
+// studentId: 2, 
+// studentName: "Lu Kang",
+// payedAmount: 1300,
+// year: 2023
+// },
+// {
+// studentId: 2, 
+// studentName: "Lu Kang",
+// payedAmount: 1200,
+// year: 2023
+// }
+// ];
+
+// const maxPayment = Math.max(...payments.map(({ payedAmount }) => payedAmount));
+// console.log("Max payment:", maxPayment);
+
+// // 2. Sum of all payments
+// const totalPayments = payments.reduce((sum, { payedAmount }) => sum + payedAmount, 0);
+// console.log("Total sum of payments:", totalPayments);
+
+// // 3. Count of all payments > 1500
+// const countOver1500 = payments.filter(({ payedAmount }) => payedAmount > 1500).length;
+// console.log("Payments > 1500:", countOver1500);
+
+// // 4. Average of all payments
+// const averagePayment = totalPayments / payments.length;
+// console.log("Average payment:", averagePayment);
+
+// // 5. Sum by student
+// const paymentsByStudent = Object.values(
+//   payments.reduce((acc, { studentId, studentName, payedAmount }) => {
+//     if (!acc[studentId]) {
+//       acc[studentId] = { studentId, studentName, totalPayed: 0 };
+//     }
+//     acc[studentId].totalPayed += payedAmount;
+//     return acc;
+//   }, {})
+// );
+
+// console.log("Payments by student:", paymentsByStudent);
+
+
+
+
+
+
+function createCounter(){
+   let count = 1
+   return function () {
+    count++
+    return count
+   }
+   
+}
+const counter = createCounter()
+
+console.log(counter())
+console.log(counter())
+console.log(counter())
+
+
